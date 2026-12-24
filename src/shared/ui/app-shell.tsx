@@ -39,7 +39,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                   <span className="text-primary">Scale</span>
                 </p>
                 <p className="mt-1 text-sm text-muted-foreground">
-                  UFC weight classes, champions & cuts
+                  UFC weight classes & champions
                 </p>
               </div>
             </div>
